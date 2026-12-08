@@ -2,3 +2,5 @@ Register
 lupa Sreenshoot
 Login
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/88be2ff4-857f-4f47-b6f3-8fb69f12e262" />
+CRUD
+<img width="1920" height="1020" alt="Screenshot 2026-12-08 163646" src="https://github.com/user-attachments/assets/d0cc86e7-4ce6-480e-9891-fc7417a84477" />
