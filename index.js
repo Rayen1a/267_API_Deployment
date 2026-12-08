@@ -28,6 +28,10 @@ app.use(async (req, res, next) => {
   }
 });
 
+app.get("/", (req, res) => {
+  res.send("API Deployment Berhasil Berjalan!");
+});
+
 app.use("/api", require("./routes/api"));
 
 module.exports = app;
